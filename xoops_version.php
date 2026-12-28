@@ -40,7 +40,6 @@ $modversion['min_php']             = '8.2';
 $modversion['min_xoops']           = '2.7.0';
 $modversion['min_admin']           = '1.2';
 $modversion['min_db']              = ['mysql' => '5.5'];
-$modversion['min_modules']         = ['mtools' => '1.2.0'];
 
 // SQL Tables
 // $modversion['sqlfile']['mysql'] = 'sql/mysql.sql';

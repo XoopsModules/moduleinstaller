@@ -18,15 +18,15 @@ It does **not** replace System → Modules for single-module installs; it speeds
 |-----------|---------|
 | XOOPS | 2.7.0+ |
 | PHP | 8.2+ |
-| [mtools](https://github.com/XoopsModules25x/mtools) | 1.2.0+ (**installed**; does not need to be active) |
+| ModuleTools | part of XOOPS 2.7.5 and later, nothing to install |
 
 ---
 
 ## Install and upgrade
 
-> **mtools must be _installed_, not merely present.** Having the mtools files under `modules/mtools/` is **not** enough — ModuleInstaller verifies mtools' *installed* version (≥ 1.2.0) and refuses to install otherwise. mtools does **not** need to be activated.
+> ModuleTools comes with XOOPS 2.7.5 and later. There is nothing else to install.
 
-1. Install **mtools** ≥ 1.2.0 via **Admin → System → Modules** if it is not already installed.  
+1. Use XOOPS 2.7.5 or later; it has the library ModuleTools.
 2. Place this module under `modules/moduleinstaller/`.  
 3. In **Admin → System → Modules**, install or **update** “Installer”.  
 4. Open **Admin → Installer**.
@@ -147,7 +147,7 @@ After Focus, a success notice may include a link to open the **auto-snapshot** s
 
 | Symptom | What to try |
 |---------|-------------|
-| Cannot install ModuleInstaller | Install mtools ≥ 1.2.0 first |
+| Cannot install ModuleInstaller | Update XOOPS to 2.7.5 or later |
 | Bulk Update errors | Confirm System modulesadmin is present; check PHP error log |
 | “Missing on disk” in a set | Module folder gone; uncheck and save |
 | Focus plan empty | Site already matches the set (nothing to change) |

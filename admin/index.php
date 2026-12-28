@@ -19,7 +19,7 @@ use XoopsModules\Moduleinstaller\AdminBulkPage;
 use XoopsModules\Moduleinstaller\Helper;
 use XoopsModules\Moduleinstaller\ModuleCatalog;
 use XoopsModules\Moduleinstaller\Set\ModuleSetRepository;
-use XoopsModules\Mtools\Common\TestdataButtons;
+use Xoops\ModuleTools\Common\TestdataButtons;
 
 require_once __DIR__ . '/admin_header.php';
 xoops_cp_header();
@@ -29,7 +29,7 @@ $adminObject = Admin::getInstance();
 $helper = Helper::getInstance();
 $adminObject->displayNavigation(basename(__FILE__));
 
-// mtools sample-data buttons (Load / Save / Clear sample module sets)
+// ModuleTools sample-data buttons (Load / Save / Clear sample module sets)
 // Always register so hide/show toggle works; flag comes from displaySampleButton preference or admin.yml
 TestdataButtons::loadButtonConfig($adminObject, $helper);
 $adminObject->displayButton('left', '');

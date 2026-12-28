@@ -85,19 +85,19 @@ parameters:
 			path: admin/index.php
 
 		-
-			message: '#^Call to static method hideButtons\(\) on an unknown class XoopsModules\\Mtools\\Common\\TestdataButtons\.$#'
+			message: '#^Call to static method hideButtons\(\) on an unknown class Xoops\\ModuleTools\\Common\\TestdataButtons\.$#'
 			identifier: class.notFound
 			count: 1
 			path: admin/index.php
 
 		-
-			message: '#^Call to static method loadButtonConfig\(\) on an unknown class XoopsModules\\Mtools\\Common\\TestdataButtons\.$#'
+			message: '#^Call to static method loadButtonConfig\(\) on an unknown class Xoops\\ModuleTools\\Common\\TestdataButtons\.$#'
 			identifier: class.notFound
 			count: 1
 			path: admin/index.php
 
 		-
-			message: '#^Call to static method showButtons\(\) on an unknown class XoopsModules\\Mtools\\Common\\TestdataButtons\.$#'
+			message: '#^Call to static method showButtons\(\) on an unknown class Xoops\\ModuleTools\\Common\\TestdataButtons\.$#'
 			identifier: class.notFound
 			count: 1
 			path: admin/index.php
@@ -1063,7 +1063,7 @@ parameters:
 			path: include/common.php
 
 		-
-			message: '#^Call to static method fromHelper\(\) on an unknown class XoopsModules\\Mtools\\Module\\ModuleContext\.$#'
+			message: '#^Call to static method fromHelper\(\) on an unknown class Xoops\\ModuleTools\\Module\\ModuleContext\.$#'
 			identifier: class.notFound
 			count: 1
 			path: include/common.php
@@ -1147,13 +1147,13 @@ parameters:
 			path: include/oninstall.php
 
 		-
-			message: '#^Call to static method install\(\) on an unknown class XoopsModules\\Mtools\\Module\\Installer\.$#'
+			message: '#^Call to static method install\(\) on an unknown class Xoops\\ModuleTools\\Module\\Installer\.$#'
 			identifier: class.notFound
 			count: 1
 			path: include/oninstall.php
 
 		-
-			message: '#^Call to static method prepare\(\) on an unknown class XoopsModules\\Mtools\\Module\\Installer\.$#'
+			message: '#^Call to static method prepare\(\) on an unknown class Xoops\\ModuleTools\\Module\\Installer\.$#'
 			identifier: class.notFound
 			count: 1
 			path: include/oninstall.php
@@ -1183,7 +1183,7 @@ parameters:
 			path: include/oninstall.php
 
 		-
-			message: '#^Instantiated class XoopsModules\\Mtools\\Common\\Configurator not found\.$#'
+			message: '#^Instantiated class Xoops\\ModuleTools\\Common\\Configurator not found\.$#'
 			identifier: class.notFound
 			count: 2
 			path: include/oninstall.php
@@ -1207,7 +1207,7 @@ parameters:
 			path: include/onuninstall.php
 
 		-
-			message: '#^Call to static method rrmdir\(\) on an unknown class XoopsModules\\Mtools\\Common\\FilesManagement\.$#'
+			message: '#^Call to static method rrmdir\(\) on an unknown class Xoops\\ModuleTools\\Common\\FilesManagement\.$#'
 			identifier: class.notFound
 			count: 1
 			path: include/onuninstall.php
@@ -1231,25 +1231,25 @@ parameters:
 			path: include/onupdate.php
 
 		-
-			message: '#^Call to static method copyBlankFiles\(\) on an unknown class XoopsModules\\Mtools\\Module\\Installer\.$#'
+			message: '#^Call to static method copyBlankFiles\(\) on an unknown class Xoops\\ModuleTools\\Module\\Installer\.$#'
 			identifier: class.notFound
 			count: 1
 			path: include/onupdate.php
 
 		-
-			message: '#^Call to static method createUploadFolders\(\) on an unknown class XoopsModules\\Mtools\\Module\\Installer\.$#'
+			message: '#^Call to static method createUploadFolders\(\) on an unknown class Xoops\\ModuleTools\\Module\\Installer\.$#'
 			identifier: class.notFound
 			count: 2
 			path: include/onupdate.php
 
 		-
-			message: '#^Call to static method purgeHtmlTemplates\(\) on an unknown class XoopsModules\\Mtools\\Module\\Installer\.$#'
+			message: '#^Call to static method purgeHtmlTemplates\(\) on an unknown class Xoops\\ModuleTools\\Module\\Installer\.$#'
 			identifier: class.notFound
 			count: 1
 			path: include/onupdate.php
 
 		-
-			message: '#^Call to static method removeOldAssets\(\) on an unknown class XoopsModules\\Mtools\\Module\\Installer\.$#'
+			message: '#^Call to static method removeOldAssets\(\) on an unknown class Xoops\\ModuleTools\\Module\\Installer\.$#'
 			identifier: class.notFound
 			count: 1
 			path: include/onupdate.php
@@ -1261,7 +1261,7 @@ parameters:
 			path: include/onupdate.php
 
 		-
-			message: '#^Instantiated class XoopsModules\\Mtools\\Common\\Configurator not found\.$#'
+			message: '#^Instantiated class Xoops\\ModuleTools\\Common\\Configurator not found\.$#'
 			identifier: class.notFound
 			count: 2
 			path: include/onupdate.php

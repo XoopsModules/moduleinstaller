@@ -17,7 +17,7 @@
  */
 
 use XoopsModules\Moduleinstaller\Helper;
-use XoopsModules\Mtools\Common\FilesManagement;
+use Xoops\ModuleTools\Common\FilesManagement;
 
 if ((! defined('XOOPS_ROOT_PATH')) || ! ($GLOBALS['xoopsUser'] instanceof \XoopsUser)
     || ! $GLOBALS['xoopsUser']->isAdmin()) {

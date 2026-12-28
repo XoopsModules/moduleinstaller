@@ -18,8 +18,8 @@
 
 use XoopsModules\Moduleinstaller\Helper;
 use XoopsModules\Moduleinstaller\Utility;
-use XoopsModules\Mtools\Common\Configurator;
-use XoopsModules\Mtools\Module\Installer;
+use Xoops\ModuleTools\Common\Configurator;
+use Xoops\ModuleTools\Module\Installer;
 
 if ((! defined('XOOPS_ROOT_PATH')) || ! ($GLOBALS['xoopsUser'] instanceof \XoopsUser)
     || ! $GLOBALS['xoopsUser']->isAdmin()) {
@@ -35,9 +35,9 @@ require __DIR__ . '/../bootstrap.php';
  */
 function xoops_module_pre_update_moduleinstaller(\XoopsModule $module): bool
 {
-    $mtoolsDependencyError = moduleinstaller_mtools_dependency_error();
-    if ('' !== $mtoolsDependencyError) {
-        $module->setErrors($mtoolsDependencyError);
+    $moduletoolsDependencyError = moduleinstaller_moduletools_dependency_error();
+    if ('' !== $moduletoolsDependencyError) {
+        $module->setErrors($moduletoolsDependencyError);
 
         return false;
     }
@@ -60,9 +60,9 @@ function xoops_module_pre_update_moduleinstaller(\XoopsModule $module): bool
  */
 function xoops_module_update_moduleinstaller(\XoopsModule $module, $previousVersion = null): bool
 {
-    $mtoolsDependencyError = moduleinstaller_mtools_dependency_error();
-    if ('' !== $mtoolsDependencyError) {
-        $module->setErrors($mtoolsDependencyError);
+    $moduletoolsDependencyError = moduleinstaller_moduletools_dependency_error();
+    if ('' !== $moduletoolsDependencyError) {
+        $module->setErrors($moduletoolsDependencyError);
 
         return false;
     }

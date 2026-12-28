@@ -31,12 +31,12 @@ How-to: [docs/TUTORIAL.md](docs/TUTORIAL.md)
 |-------------|------------------------------------------------------------|
 | XOOPS | **2.7.0+**                                                 |
 | PHP | **8.2+**                                                   |
-| [mtools](https://github.com/XoopsModules25x/mtools) | **1.2.0+** (must be **installed**; does not need to be active) |
+| ModuleTools | part of XOOPS 2.7.5 and later, nothing to install |
 | MySQL | 5.5+                                                       |
 
-> ⚠️ **mtools must be _installed_, not just present.** Extracting the mtools files into `modules/mtools/` is **not** enough — ModuleInstaller verifies mtools' *installed* version (≥ 1.2.0) via **Admin → System → Modules** and refuses to install if mtools is present on disk but not installed. mtools does **not** need to be activated (installed-but-inactive is fine).
+> ModuleTools comes with XOOPS 2.7.5 and later. There is nothing else to install.
 
-> **1.5.1** required only PHP 7.4+ and XOOPS 2.5.10+ and did not depend on mtools.
+> **1.5.1** required only PHP 7.4+ and XOOPS 2.5.10+ and did not depend on ModuleTools.
 
 ---
 
@@ -63,7 +63,7 @@ Bulk **Update** uses the System modulesadmin helpers shipped with XOOPS core.
 
 - Counts for sets, updates available, active / installed / on-disk modules  
 - Link to restore the last **Focus** snapshot  
-- Optional **sample data** buttons (mtools `TestdataButtons`) controlled by preference **Show sample-data buttons?**
+- Optional **sample data** buttons (ModuleTools `TestdataButtons`) controlled by preference **Show sample-data buttons?**
 
 ### Sample data (module sets)
 
@@ -109,14 +109,14 @@ XOOPS_VAR_PATH/configs/moduleinstaller/sets/
 - `ModuleActionService` / `ModuleActionResult` — multi-module actions with per-item results  
 - `ModuleCatalog` — installed / available / active inventory and candidates  
 - `Set\*` — set model, YAML repository, resolver, applier  
-- `bootstrap.php` + mtools `ConsumerRuntime` dependency check  
+- `bootstrap.php` + ModuleTools `ConsumerRuntime` dependency check  
 - Admin input via **Xmf\Request**; CSRF on bulk POST and set mutations  
 
 ---
 
 ## Installation
 
-1. Install **mtools** ≥ 1.2.0 (leave inactive if you prefer).  
+1. Use XOOPS 2.7.5 or later; it has the library ModuleTools.
 2. Extract this module into `modules/moduleinstaller/`.  
 3. In XOOPS Admin → System → Modules, install **Installer**.  
 4. Open **Admin → Installer** and use the tabs as needed.  
@@ -126,7 +126,7 @@ Ops manual: [XOOPS Operations Manual](https://xoops.gitbook.io/).
 
 ### Upgrade from 1.5.1
 
-1. Install mtools ≥ 1.2.0 if missing.  
+1. Use XOOPS 2.7.5 or later; it has the library ModuleTools.
 2. Upload the new module files over the old tree.  
 3. Run **Update** on ModuleInstaller in System → Modules.  
 4. Confirm PHP ≥ 8.2 and XOOPS ≥ 2.7.0.  
@@ -147,7 +147,7 @@ composer analyse     # PHPStan (phpstan.neon.dist)
 composer test        # vendor/bin/phpunit
 ```
 
-Without local `vendor/`, unit tests still boot via `preloads/autoloader.php` + site `xoops_lib` + sibling `mtools` when present.
+Without local `vendor/`, unit tests still boot via `preloads/autoloader.php` + site `xoops_lib`.
 
 - Unit tests: `tests/Unit/` · helpers: `tests/helpers/`  
 - Static analysis: `phpstan.neon.dist`, `phpstan-bootstrap.php`, `stubs/xoops.stub`  

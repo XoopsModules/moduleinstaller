@@ -15,7 +15,7 @@
 
     <h4 class="odd">Install/uninstall</h4>
 
-    Install and enable (or at least install) the <strong>mtools</strong> module (1.2.0+) first.
+    ModuleTools is part of XOOPS 2.7.5 and later, so there is nothing else to install.
     Then extract the /moduleinstaller folder into the ../modules directory and install through
     Admin -> System Module -> Modules. <br><br>
     Detailed instructions on installing modules are available in the <a

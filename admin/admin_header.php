@@ -28,9 +28,9 @@ require_once \XOOPS_ROOT_PATH . '/class/xoopsformloader.php';
 
 require __DIR__ . '/../bootstrap.php';
 
-$mtoolsDependencyError = moduleinstaller_mtools_dependency_error();
-if ('' !== $mtoolsDependencyError) {
-    redirect_header(\XOOPS_URL . '/admin.php', 3, $mtoolsDependencyError);
+$moduletoolsDependencyError = moduleinstaller_moduletools_dependency_error();
+if ('' !== $moduletoolsDependencyError) {
+    redirect_header(\XOOPS_URL . '/admin.php', 3, $moduletoolsDependencyError);
     exit;
 }
 

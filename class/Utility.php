@@ -15,12 +15,12 @@ namespace XoopsModules\Moduleinstaller;
  */
 
 
-use XoopsModules\Mtools;
+use Xoops\ModuleTools;
 
 /**
  * Class Utility
  */
-class Utility extends Mtools\Common\SysUtility
+class Utility extends ModuleTools\Common\SysUtility
 {
     //--------------- Custom module methods -----------------------------
 }

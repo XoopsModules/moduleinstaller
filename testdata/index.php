@@ -3,8 +3,8 @@
 /**
  * Sample data for ModuleInstaller — sample **module sets** (YAML), not DB tables.
  *
- * Uses the mtools TestdataButtons contract (op=load|save|clear) so admin home
- * Load / Save / Clear sample buttons work like other mtools consumers.
+ * Uses the ModuleTools TestdataButtons contract (op=load|save|clear) so admin home
+ * Load / Save / Clear sample buttons work like other ModuleTools consumers.
  *
  * @copyright 2000-2026 XOOPS Project (https://xoops.org)
  * @license   https://www.gnu.org/licenses/gpl-2.0.html GNU GPL
@@ -20,9 +20,9 @@ use XoopsModules\Moduleinstaller\Set\ModuleSetRepository;
 require \dirname(__DIR__, 3) . '/include/cp_header.php';
 require \dirname(__DIR__) . '/bootstrap.php';
 
-$mtoolsDependencyError = moduleinstaller_mtools_dependency_error();
-if ('' !== $mtoolsDependencyError) {
-    redirect_header(XOOPS_URL . '/admin.php', 3, $mtoolsDependencyError);
+$moduletoolsDependencyError = moduleinstaller_moduletools_dependency_error();
+if ('' !== $moduletoolsDependencyError) {
+    redirect_header(XOOPS_URL . '/admin.php', 3, $moduletoolsDependencyError);
     exit;
 }
 

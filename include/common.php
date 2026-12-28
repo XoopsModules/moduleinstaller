@@ -19,7 +19,7 @@
 use Xmf\Module\Admin;
 use XoopsModules\Moduleinstaller\Helper;
 use XoopsModules\Moduleinstaller\Utility;
-use XoopsModules\Mtools\Module\ModuleContext;
+use Xoops\ModuleTools\Module\ModuleContext;
 
 /** @var Admin $adminObject */
 /** @var Utility $utility */
@@ -36,7 +36,7 @@ $utility = new Utility();
 
 $helper->loadLanguage('common');
 
-// Standard {UP}_* path/URL constants from the shared mtools module context.
+// Standard {UP}_* path/URL constants from the shared ModuleTools module context.
 $context = ModuleContext::fromHelper($helper);
 $context->defineConstants();
 

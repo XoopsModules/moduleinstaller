@@ -9,8 +9,7 @@ declare(strict_types=1);
  *   1. Integration: a *configured* XOOPS is reachable (XOOPS_ROOT_PATH points at a
  *      tree that actually has a mainfile.php). We boot it so handlers, Criteria and
  *      core classes are live. XOOPS_OVERLAY_INTEGRATION is then true.
- *   2. Unit-only: no bootable XOOPS. Composer autoload (or preloads fallback) +
- *      mtools public bootstrap when the sibling checkout exists.
+ *   2. Unit-only: no bootable XOOPS. Composer autoload (or preloads fallback).
  *
  * xoops-overlay:profile=core27
  */
@@ -30,13 +29,6 @@ if (\is_file($composerAutoload)) {
 }
 
 require_once __DIR__ . '/helpers/RequiresXoops.php';
-
-// ModuleInstaller consumes mtools (Utility extends Mtools\Common\SysUtility).
-// In unit-only CI the sibling module PSR-4 is not registered unless we load it.
-$mtoolsBootstrap = \dirname($moduleRoot) . '/mtools/bootstrap.php';
-if (\is_file($mtoolsBootstrap)) {
-    require_once $mtoolsBootstrap;
-}
 
 // Defaults used by ModuleSetRepository when tests do not inject a storage path.
 if (! \defined('XOOPS_ROOT_PATH')) {

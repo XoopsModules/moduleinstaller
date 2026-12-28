@@ -207,8 +207,8 @@ namespace Xmf\Module\Helper {
     }
 }
 
-namespace XoopsModules\Mtools\Common {
-    // mtools (>= 1.2.0) consumer base; not composer-autoloadable during standalone
+namespace Xoops\ModuleTools\Common {
+    // base class of ModuleTools; not composer-autoloadable during standalone
     // analysis. Stub only what ModuleInstaller consumes (see class/Utility.php,
     // include/on{install,update}.php). Extend as more SysUtility APIs are used.
     class SysUtility

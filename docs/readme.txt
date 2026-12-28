@@ -16,14 +16,13 @@ Requirements
 ------------
 - XOOPS >= 2.7.0
 - PHP >= 8.2
-- mtools module >= 1.2.0 (installed; active not required)
+- ModuleTools (part of XOOPS 2.7.5 and later)
 - MySQL >= 5.5
 
 
 Install / uninstall
 -------------------
-1. Install mtools >= 1.2.0 first. It must be INSTALLED (Admin -> System -> Modules),
-   not merely present in modules/mtools/; it does not need to be activated.
+1. Use XOOPS 2.7.5 or later; it has the library ModuleTools.
 2. Extract this module into ../modules/moduleinstaller
 3. Install through Admin → System Module → Modules.
 
@@ -78,7 +77,7 @@ highlight, filter, Apply set / sets panels, sticky selection bar).
 
 Upgrade from 1.5.1
 ------------------
-1. Install mtools >= 1.2.0
+1. Use XOOPS 2.7.5 or later; it has the library ModuleTools.
 2. Replace module files and run System → Modules → Update on ModuleInstaller
 3. Ensure PHP 8.2+ and XOOPS 2.7.0+
 
