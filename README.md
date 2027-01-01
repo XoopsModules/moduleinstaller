@@ -152,7 +152,7 @@ Without local `vendor/`, unit tests still boot via `preloads/autoloader.php` + s
 - Unit tests: `tests/Unit/` · helpers: `tests/helpers/`  
 - Static analysis: `phpstan.neon.dist`, `phpstan-bootstrap.php`, `stubs/xoops.stub`  
 - Style: `.php-cs-fixer.dist.php` · Rector: `rector.php`  
-- CI: `.github/workflows/` (CI, release ZIP via `git archive`, optional SonarCloud)  
+- CI: `.github/workflows/` (CI, release ZIP via `git archive`)  
 - Roadmap: [docs/TODO.md](docs/TODO.md)  
 - Contributing: [CONTRIBUTING.md](CONTRIBUTING.md) / [`.github/CONTRIBUTING.md`](.github/CONTRIBUTING.md)  
 
