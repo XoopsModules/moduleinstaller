@@ -16,10 +16,10 @@
  * ModuleInstaller update hooks.
  */
 
-use XoopsModules\Moduleinstaller\Helper;
-use XoopsModules\Moduleinstaller\Utility;
 use Xoops\ModuleTools\Common\Configurator;
 use Xoops\ModuleTools\Module\Installer;
+use XoopsModules\Moduleinstaller\Helper;
+use XoopsModules\Moduleinstaller\Utility;
 
 if ((! defined('XOOPS_ROOT_PATH')) || ! ($GLOBALS['xoopsUser'] instanceof \XoopsUser)
     || ! $GLOBALS['xoopsUser']->isAdmin()) {

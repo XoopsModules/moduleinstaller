@@ -29,12 +29,10 @@ if (! \function_exists('moduleinstaller_moduletools_dependency_error')) {
     function moduleinstaller_moduletools_dependency_error(): string
     {
         if (! \class_exists(ConsumerRuntime::class)) {
-            $error = 'The XOOPS ModuleTools library is missing. Repair or update XOOPS (2.7.5 or later has it).';
-        } else {
-            // API 1.0.0 + version 1.2.0 (Configurator::forModule, Module\Installer, ModuleContext)
-            $error = ConsumerRuntime::dependencyError('1.0.0', '1.2.0');
+            return 'The XOOPS ModuleTools library is missing. Repair or update XOOPS (2.7.5 or later has it).';
         }
 
-        return $error;
+        // API 1.0.0 + version 1.2.0 (Configurator::forModule, Module\Installer, ModuleContext)
+        return ConsumerRuntime::dependencyError('1.0.0', '1.2.0');
     }
 }

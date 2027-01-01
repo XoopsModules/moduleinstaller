@@ -17,9 +17,9 @@
  */
 
 use Xmf\Module\Admin;
+use Xoops\ModuleTools\Module\ModuleContext;
 use XoopsModules\Moduleinstaller\Helper;
 use XoopsModules\Moduleinstaller\Utility;
-use Xoops\ModuleTools\Module\ModuleContext;
 
 /** @var Admin $adminObject */
 /** @var Utility $utility */

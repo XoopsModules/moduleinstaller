@@ -16,8 +16,8 @@
  * ModuleInstaller uninstall hooks.
  */
 
-use XoopsModules\Moduleinstaller\Helper;
 use Xoops\ModuleTools\Common\FilesManagement;
+use XoopsModules\Moduleinstaller\Helper;
 
 if ((! defined('XOOPS_ROOT_PATH')) || ! ($GLOBALS['xoopsUser'] instanceof \XoopsUser)
     || ! $GLOBALS['xoopsUser']->isAdmin()) {
