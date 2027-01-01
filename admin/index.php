@@ -15,11 +15,11 @@
 
 use Xmf\Module\Admin;
 use Xmf\Request;
+use Xoops\ModuleTools\Common\TestdataButtons;
 use XoopsModules\Moduleinstaller\AdminBulkPage;
 use XoopsModules\Moduleinstaller\Helper;
 use XoopsModules\Moduleinstaller\ModuleCatalog;
 use XoopsModules\Moduleinstaller\Set\ModuleSetRepository;
-use Xoops\ModuleTools\Common\TestdataButtons;
 
 require_once __DIR__ . '/admin_header.php';
 xoops_cp_header();
